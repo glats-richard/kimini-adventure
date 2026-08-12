@@ -1,5 +1,5 @@
 :HL["/kimini-adventure/_next/static/chunks/0j6d8he-x2xkz.css","style"]
-:HL["/kimini-adventure/_next/static/chunks/2fwsodyq_x564.css","style"]
+:HL["/kimini-adventure/_next/static/chunks/3uwr5z6v8go_-.css","style"]
 :HL["/kimini-adventure/_next/static/media/00f457ce1a97fd24-s.p.27-6uw3v9b7z8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/011f4f4acc84d3b5-s.p.0_r8vkqkbps_a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/02afb0e4cdf1e66e-s.p.2scprq3hq-wu7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -358,4 +358,4 @@
 :HL["/kimini-adventure/_next/static/media/fd1ac1557c183e67-s.p.1zgvrjalb3bbj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/fe17762eda88ad44-s.p.2ewz3gaa3icv_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/fedf18a59f62884e-s.p.16p6-t0sz5eq0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"szHLnq3sPcikBLsmjq4Mb"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"-OgZyH4QWuN2sZY4tLxib"}

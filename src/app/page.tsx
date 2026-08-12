@@ -195,8 +195,8 @@ export default function KiminiAdventure() {
           <section key={stageNum} className={`stage-section ${isStageLocked ? "stage-locked" : ""}`}
             style={{
               backgroundImage: stageNum === 1
-                ? "url('/assets/figma/bkg_1.png')" 
-                : "url('/assets/figma/bkg_2.png')",
+                ? "url('/kimini-adventure/assets/figma/bkg_1.png')" 
+                : "url('/kimini-adventure/assets/figma/bkg_2.png')",
               backgroundSize: "cover",
               backgroundPosition: "center top",
               backgroundRepeat: "no-repeat",
@@ -265,11 +265,11 @@ export default function KiminiAdventure() {
                           borderColor: state !== "locked" ? step.color : "#ccc",
                           boxShadow: state !== "locked" ? `0 0 20px ${step.color}33` : "none",
                           backgroundImage: state === "completed" 
-                            ? "url('/assets/figma/trasure_achieved.png')"
+                            ? "url('/kimini-adventure/assets/figma/trasure_achieved.png')"
                             : state === "active"
-                            ? `url('/assets/figma/node_pink.png')`
+                            ? `url('/kimini-adventure/assets/figma/node_pink.png')`
                             : state === "locked" && step.id <= 5
-                            ? `url('/assets/figma/note_orange.png')`
+                            ? `url('/kimini-adventure/assets/figma/note_orange.png')`
                             : "none",
                           backgroundSize: "cover",
                           backgroundPosition: "center",
@@ -315,16 +315,16 @@ export default function KiminiAdventure() {
 
               {/* Piyo characters — さらに大きく表示（2倍） */}
               <div className="piyo piyo-1">
-                <Image src="/assets/figma/piyo-cheer.png" alt="ぴよ" width={240} height={240} />
+                <Image src="/kimini-adventure/assets/figma/piyo-cheer.png" alt="ぴよ" width={240} height={240} />
               </div>
               {stageNum === 2 && (
                 <div className="piyo piyo-2">
-                  <Image src="/assets/figma/piyo-sit.png" alt="ぴよ" width={220} height={220} />
+                  <Image src="/kimini-adventure/assets/figma/piyo-sit.png" alt="ぴよ" width={220} height={220} />
                 </div>
               )}
               {stageNum === 1 && (
                 <div className="piyo piyo-3">
-                  <Image src="/assets/figma/piyo-walk.png" alt="ぴよ" width={200} height={200} />
+                  <Image src="/kimini-adventure/assets/figma/piyo-walk.png" alt="ぴよ" width={200} height={200} />
                 </div>
               )}
             </div>
@@ -343,7 +343,7 @@ export default function KiminiAdventure() {
       {allDone && (
         <section className="all-clear">
           <div className="all-clear-inner">
-            <Image src="/assets/figma/piyo-jump.png" alt="おめでとう" width={150} height={150} />
+            <Image src="/kimini-adventure/assets/figma/piyo-jump.png" alt="おめでとう" width={150} height={150} />
             <h2>🏆 全ステージクリア！</h2>
             <p>おめでとうございます！冒険コンプリート！</p>
           </div>

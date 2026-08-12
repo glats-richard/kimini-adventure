@@ -381,7 +381,7 @@ body {
 }
 
 .step-circle[style*="note_orange"] {
-  background-image: url('/assets/figma/note_orange.png') !important;
+  background-image: url('/kimini-adventure/assets/figma/note_orange.png') !important;
   background-size: cover;
   border-color: var(--orange-light);
 }
