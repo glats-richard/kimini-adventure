@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback, useRef, useMemo } from "react";
 import Image from "next/image";
 
 /* ========== Types ========== */
@@ -315,18 +315,21 @@ export default function KiminiAdventure() {
 
               {/* Piyo characters — さらに大きく表示（2倍） */}
               <div className="piyo piyo-1">
-                <Image src="/kimini-adventure/assets/figma/piyo-cheer.png" alt="ぴよ" width={240} height={240} />
+                <Image src="/kimini-adventure/assets/figma/piyo-cheer.png" alt="ぴよ" width={240} height={240} priority={stageNum === 1} />
               </div>
               {stageNum === 2 && (
                 <div className="piyo piyo-2">
-                  <Image src="/kimini-adventure/assets/figma/piyo-sit.png" alt="ぴよ" width={220} height={220} />
+                  <Image src="/kimini-adventure/assets/figma/piyo-sit.png" alt="ぴよ" width={220} height={220} priority />
                 </div>
               )}
+
               {stageNum === 1 && (
                 <div className="piyo piyo-3">
-                  <Image src="/kimini-adventure/assets/figma/piyo-walk.png" alt="ぴよ" width={200} height={200} />
+                  <Image src="/kimini-adventure/assets/figma/piyo-walk.png" alt="ぴよ" width={200} height={200} priority />
+
                 </div>
               )}
+
             </div>
           </section>
         );
