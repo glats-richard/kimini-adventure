@@ -1,3 +1,4 @@
 :HL["/kimini-adventure/_next/static/chunks/0j6d8he-x2xkz.css","style"]
+:HL["/kimini-adventure/_next/static/chunks/3y8g850wf9s31.css","style"]
 :HL["/kimini-adventure/_next/static/chunks/3uwr5z6v8go_-.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"9pqmGL7_Vt12kJsGNsq3z"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"tUdklX_HOz7-Rwe3rwh6t"}

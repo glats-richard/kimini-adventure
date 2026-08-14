@@ -350,73 +350,57 @@ export default function KiminiAdventure() {
         </section>
       )}
 
-      {/* ======== Detail Popup ======== */}
+      {/* ======== Mission Modal (Figma) ======== */}
       {showDetailPopup && selectedStep && (
-        <div className="overlay" onClick={() => setShowDetailPopup(false)}>
-          <div 
-            className="detail-popup" 
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button className="popup-close" onClick={() => setShowDetailPopup(false)}>✕</button>
-            <div className="detail-content">
-              <div className="step-indicator">
-                <span className="step-number">{selectedStep.id}</span>
-                <span className="step-total">/ {totalSteps}</span>
-              </div>
-              <h3 className="detail-title">
-                {selectedStep.label}
-              </h3>
-              <p className="detail-desc">{selectedStep.sublabel}</p>
-              
-              <div className="progress-visual">
-                <div className="progress-bar">
-                  <div 
-                    className="progress-fill-modal" 
-                    style={{ 
-                      width: `${(selectedStep.id / totalSteps) * 100}%`,
-                      background: selectedStep.color 
-                    }}
-                  />
-                </div>
-                <span className="progress-text">
-                  {Math.round((selectedStep.id / totalSteps) * 100)}% 完了
-                </span>
+        <div className="mission-overlay" onClick={() => setShowDetailPopup(false)}>
+          <div className="mission-modal" onClick={(e) => e.stopPropagation()}>
+            <div className="mission-redframe">
+              <button className="mission-close" onClick={() => setShowDetailPopup(false)}>✕</button>
+
+              {/* Header */}
+              <div className="mission-head">
+                <div className="mission-badge">Mission</div>
+                <div className="mission-num">{selectedStep.id}</div>
+                <div className="mission-sub">{selectedStep.label}</div>
               </div>
 
-              <div className="character-message">
-                <div className="character-icon">🐣</div>
-                <div className="character-text">
-                  {selectedStep.id === 1 && "音の練習から始めよう！フォニックスは英語の基礎だよ。一緒に頑張ろう！"}
-                  {selectedStep.id === 2 && "基本フレーズを覚えて、会話の土台を作ろう！毎日少しずつ練習するのがコツだよ。"}
-                  {selectedStep.id === 3 && "マイクの設定を確認して、クリアな音声でレッスンに臨もう！準備は大切だよ。"}
-                  {selectedStep.id === 4 && "予習教材でレッスンの内容を確認しておこう！予習をするとレッスンがもっと楽しくなるよ。"}
-                  {selectedStep.id === 5 && "いよいよレッスン予約！ワクワクするね！新しい先生との出会いが待っているよ。"}
+              {/* Items */}
+              <div className="mission-items">
+                <div className="mission-item">
+                  <span className="mission-item-icon">🥚</span>
+                  <span className="mission-item-text">準備をしよう</span>
+                </div>
+                <div className="mission-item">
+                  <span className="mission-item-icon">{selectedStep.icon}</span>
+                  <span className="mission-item-text">{selectedStep.sublabel}</span>
+                </div>
+                <div className="mission-item">
+                  <span className="mission-item-icon">✏️</span>
+                  <span className="mission-item-text">ひとこと英語で話そう</span>
                 </div>
               </div>
 
-              <div className="action-buttons">
-                {selectedStep.action && (
-                  <a
-                    href={selectedStep.actionUrl || "#"}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="detail-action"
-                    style={{ background: selectedStep.color }}
-                  >
-                    {selectedStep.action} →
-                  </a>
-                )}
-                <button
-                  className="detail-complete"
-                  style={{ background: selectedStep.color }}
-                  onClick={() => {
-                    const idx = STEPS.findIndex(s => s.id === selectedStep.id);
-                    completeStep(selectedStep, idx);
-                  }}
-                >
-                  ✓ 完了にする
-                </button>
-              </div>
+              {/* Description */}
+              <p className="mission-desc">
+                {selectedStep.sublabel}。がんばれば、たまごが育つよ！
+              </p>
+
+              {/* Start button */}
+              <button
+                className="mission-start"
+                onClick={() => {
+                  const idx = STEPS.findIndex(s => s.id === selectedStep.id);
+                  completeStep(selectedStep, idx);
+                }}
+              >
+                <span className="mission-start-label">Start!</span>
+                <span className="mission-start-sub">{selectedStep.action || "はじめる"}</span>
+              </button>
+            </div>
+
+            {/* Piyo mascot */}
+            <div className="mission-piyo">
+              <Image src="/kimini-adventure/assets/figma/piyo-cheer.png" alt="ぴよ" width={110} height={110} />
             </div>
           </div>
         </div>

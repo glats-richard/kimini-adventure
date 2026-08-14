@@ -1,4 +1,5 @@
 :HL["/kimini-adventure/_next/static/chunks/0j6d8he-x2xkz.css","style"]
+:HL["/kimini-adventure/_next/static/chunks/3y8g850wf9s31.css","style"]
 :HL["/kimini-adventure/_next/static/chunks/3uwr5z6v8go_-.css","style"]
 :HL["/kimini-adventure/_next/static/media/00f457ce1a97fd24-s.p.27-6uw3v9b7z8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/011f4f4acc84d3b5-s.p.0_r8vkqkbps_a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -145,6 +146,7 @@
 :HL["/kimini-adventure/_next/static/media/675ea24c6e6dfc03-s.p.0mp2-cquud94w.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/68188f4dd78ee028-s.p.2lwz8n-_qhzg2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/688a751ee59c743e-s.p.40n69v15z_uxb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kimini-adventure/_next/static/media/68d0ad77fd2c49e3-s.p.2th5n88-8_65v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/69ceb46d3c984eb3-s.p.41ktwy-dvh7ws.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/6a46d61679a5f31c-s.p.0xp9j6a1zj41v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/6ae9b0f9db78f74d-s.p.30ofhj0l0cosl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -358,4 +360,4 @@
 :HL["/kimini-adventure/_next/static/media/fd1ac1557c183e67-s.p.1zgvrjalb3bbj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/fe17762eda88ad44-s.p.2ewz3gaa3icv_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kimini-adventure/_next/static/media/fedf18a59f62884e-s.p.16p6-t0sz5eq0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"9pqmGL7_Vt12kJsGNsq3z"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"tUdklX_HOz7-Rwe3rwh6t"}
